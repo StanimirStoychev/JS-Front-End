@@ -1,0 +1,16 @@
+function sameDigits(num) {
+    let numAsString = num.toString();
+    let firstDigit = numAsString[0];
+    let allSame = true;
+    let sum = 0;
+
+    for (let digit of numAsString) {
+        if (digit !== firstDigit) {
+            allSame = false;
+        }
+        sum += Number(digit);
+    }
+
+    console.log(allSame);
+    console.log(sum);
+}
